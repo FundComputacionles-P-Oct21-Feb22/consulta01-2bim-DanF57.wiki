@@ -1,1 +1,1 @@
-![](file:///C:/Users/Daniel/Desktop/musica/Concept%20Map.jpg)
+![](https://miro.com/welcomeonboard/SE5Od2lUc3hsSnFYNk4xYjJVMmdwZDNBcVhFWmp4MlQwZDh4T3JUZmo5WWpVVFRwZlYzT0NVeTJpeEUyM1V1M3wzMDc0NDU3MzY3MTUwNTk1MTk4?invite_link_id=433295776680)
